@@ -1,0 +1,1 @@
+Here you will find plugins that take advantage of JadedSync's API.
